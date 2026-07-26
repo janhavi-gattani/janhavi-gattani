@@ -4,11 +4,15 @@
   <em>Computer Science (AI & ML) student · Building real-world solutions with AI & software</em>
 </p>
 
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/213760677-e45ca5f7-d1aa-4c2c-91e0-573819287304.gif" width="400"/>
+</p>
+
 ---
 
 ### 💫 About Me
 
-- 🎓 Third-year **Computer Science (AI & ML)** student at **Vishwakarma Institute of Technology, Pune**
+- 🎓 Final Year **Computer Science (AI & ML)** student at **Vishwakarma Institute of Technology, Pune**
 - 🤖 Passionate about artificial intelligence, machine learning, and software development
 - 🛠️ I enjoy transforming ideas into real-world solutions and sharpening my problem-solving skills
 - 🌱 Always exploring new technologies and looking for ways to make an impact through tech
@@ -83,17 +87,17 @@
 
 ---
 
-### 📊 GitHub Stats
+### 🏆 Achievements
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=janhavi-gattani&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=janhavi-gattani&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=janhavi-gattani&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+- 🥈 **First Runner-Up** — Hacksphere Hackathon (500+ Teams)
+- 🏅 **Finalist** — IIT Bombay Aarohan Hackathon 2025
+- 🎤 **IEEE SB Multimedia Head** — 2024–2025
+- 📜 **Google Data Analytics Professional Certificate** — Coursera
 
 ---
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/216644497-1951db19-8f3d-4e44-ac08-8e9d7e0d94a7.gif" width="120"/>
+</p>
 
 <p align="center"><em>Thanks for stopping by — always open to connecting and collaborating!</em></p>
