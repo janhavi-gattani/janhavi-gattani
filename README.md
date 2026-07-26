@@ -5,14 +5,14 @@
 </p>
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/213760677-e45ca5f7-d1aa-4c2c-91e0-573819287304.gif" width="400"/>
+  <img src="https://user-images.githubusercontent.com/74038190/212750999-42ff8a64-dad8-4772-9648-849968543991.gif" width="100%"/>
 </p>
 
 ---
 
 ### 💫 About Me
 
-- 🎓 Final Year **Computer Science (AI & ML)** student at **Vishwakarma Institute of Technology, Pune**
+- 🎓 Third-year **Computer Science (AI & ML)** student at **Vishwakarma Institute of Technology, Pune**
 - 🤖 Passionate about artificial intelligence, machine learning, and software development
 - 🛠️ I enjoy transforming ideas into real-world solutions and sharpening my problem-solving skills
 - 🌱 Always exploring new technologies and looking for ways to make an impact through tech
