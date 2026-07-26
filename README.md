@@ -8,7 +8,7 @@
 
 ### 💫 About Me
 
-- 🎓 Third-year **Computer Science (AI & ML)** student at **Vishwakarma Institute of Technology, Pune**
+- 🎓 Final year **Computer Science (AI & ML)** student at **Vishwakarma Institute of Technology, Pune**
 - 🤖 Passionate about artificial intelligence, machine learning, and software development
 - 🛠️ I enjoy transforming ideas into real-world solutions and sharpening my problem-solving skills
 - 🌱 Always exploring new technologies and looking for ways to make an impact through tech
